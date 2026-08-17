@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Forma Assets → KML</title>
+  <meta name="description" content="Convert Autodesk Forma Build Assets to KML for Google Earth." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <div class="eyebrow">Autodesk Forma Build · Google Earth</div>
+        <h1>Forma Assets → KML</h1>
+        <p data-i18n="heroSubtitle">Export geolocated Forma Build Assets to an enriched KML for Google Earth.</p>
+      </div>
+      <div class="header-actions">
+        <button id="helpBtn" class="header-button" type="button" data-i18n="helpButton">? Guide</button>
+        <button id="aboutBtn" class="header-button" type="button" data-i18n="aboutButton">About</button>
+        <button id="languageBtn" class="header-button" type="button" aria-label="Change language">ES</button>
+        <div class="privacy-badge" data-i18n="pagesReady">GitHub Pages ready</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <section class="card span-2">
+      <div class="step-heading"><span class="step">1</span><div><h2 data-i18n="chooseMode">Choose data source</h2><p data-i18n="chooseModeSub">Use a standard Assets table export or connect directly with APS.</p></div></div>
+      <div class="mode-grid">
+        <label class="mode-card active" id="manualModeCard"><input type="radio" name="mode" value="manual" checked><span class="mode-title" data-i18n="manualMode">Manual — XLSX export</span><span class="mode-copy" data-i18n="manualModeCopy">No Autodesk sign-in. Everything is processed locally in the browser.</span></label>
+        <label class="mode-card" id="apsModeCard"><input type="radio" name="mode" value="aps"><span class="mode-title" data-i18n="apsMode">Direct — APS connection</span><span class="mode-copy" data-i18n="apsModeCopy">Sign in with Autodesk, read the asset tree and choose the branches to export.</span></label>
+      </div>
+    </section>
+
+    <div id="manualFlow" class="contents">
+      <section class="card span-2">
+        <div class="step-heading"><span class="step">2</span><div><h2 data-i18n="loadExport">Load the Assets export</h2><p data-i18n="loadExportSub">The workbook never leaves your browser.</p></div></div>
+        <label class="drop-zone" id="dropZone" for="fileInput"><input id="fileInput" type="file" accept=".xlsx,.xls" hidden><div class="drop-icon">⇧</div><strong data-i18n="dropStrong">Drop the XLSX here</strong><span data-i18n="dropSmall">or click to choose it</span></label>
+        <div id="fileSummary" class="summary hidden" aria-live="polite"></div>
+        <div id="requirementsWarning" class="requirements-warning hidden" role="alert"></div>
+      </section>
+
+      <section class="card">
+        <div class="step-heading"><span class="step">3</span><div><h2 data-i18n="manualLinks">Forma links</h2><p data-i18n="manualLinksSub">Only needed if each KML placemark should link back to Forma Build.</p></div></div>
+        <label class="switch-row"><input id="noFormaUrlManual" type="checkbox"><span><strong data-i18n="noFormaUrl">Do not create Autodesk Forma URLs</strong><small data-i18n="noFormaUrlHelp">Project ID is not required when this is enabled.</small></span></label>
+        <div id="manualIds" class="field-grid top-gap">
+          <label><span>Project ID</span><input id="projectId" type="text" placeholder="6fc0c0f8-6005-478d-b5ef-283d76d81d68" autocomplete="off"><small><button class="inline-help" type="button" data-open-guide="project" data-i18n="whereFindProject">Where do I find this?</button></small></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="step-heading"><span class="step">4</span><div><h2 data-i18n="mappingTitle">Column mapping</h2><p data-i18n="mappingSubtitle">Required columns are detected automatically.</p></div></div>
+        <div class="field-grid compact">
+          <label><span data-i18n="name">Name</span><select id="mapName"></select></label>
+          <label><span data-i18n="description">Description</span><select id="mapDescription"></select></label>
+          <label><span>Latitude <b class="required-mark">*</b></span><select id="mapLatitude"></select></label>
+          <label><span>Longitude <b class="required-mark">*</b></span><select id="mapLongitude"></select></label>
+          <label><span data-i18n="internalAssetId">Internal Asset ID (B3F ID)</span><select id="mapAssetId"></select></label>
+        </div>
+        <p class="required-note" data-i18n="coordinateNote">* Latitude and Longitude are custom attributes and must exist in the exported XLSX.</p>
+      </section>
+    </div>
+
+    <div id="apsFlow" class="contents hidden">
+      <section class="card span-2">
+        <div class="step-heading"><span class="step">2</span><div><h2 data-i18n="apsConnectTitle">Connect to Autodesk Platform Services</h2><p data-i18n="apsConnectSub">SPA authentication uses OAuth 3-legged PKCE; no client secret is stored in this site.</p></div></div>
+        <div class="callout neutral"><strong data-i18n="apsReadOnly">Read-only in this version</strong><p data-i18n="apsReadOnlyCopy">This iteration reads Assets and generates KML. Creating/updating categories, custom attributes or Assets is deliberately not implemented yet.</p></div>
+        <div id="fileProtocolWarning" class="callout important hidden"><strong data-i18n="httpsRequiredTitle">HTTPS hosting required for APS sign-in</strong><p data-i18n="httpsRequiredText">Do not open index.html directly as file://. Publish this folder on GitHub Pages (or another HTTPS static host), register that exact page URL as an APS callback, and open the hosted URL.</p></div>
+        <div class="field-grid">
+          <label><span>APS Client ID</span><input id="apsClientId" type="text" autocomplete="off" placeholder="Your public SPA Client ID"><small data-i18n="apsClientHelp">Create/configure an APS Single-Page App and register this GitHub Pages URL as callback.</small></label>
+          <label><span data-i18n="callbackUrl">Callback URL</span><input id="apsCallback" type="text" autocomplete="off"><small data-i18n="callbackHelp">Must exactly match a callback configured in your APS app.</small></label>
+          <label><span>Project ID</span><input id="apsProjectId" type="text" autocomplete="off" placeholder="6fc0c0f8-6005-478d-b5ef-283d76d81d68"><small data-i18n="apsProjectHelp">Temporary project selector for this prototype. The asset data itself is read from APS.</small></label>
+        </div>
+        <div class="toolbar-row top-gap"><button id="apsConnectBtn" class="button primary" type="button" data-i18n="connectAutodesk">Connect with Autodesk</button><button id="apsDisconnectBtn" class="button ghost hidden" type="button" data-i18n="disconnect">Disconnect</button><span id="apsStatus" class="muted"></span></div>
+      </section>
+
+      <section class="card span-2">
+        <div class="step-heading"><span class="step">3</span><div><h2 data-i18n="assetTreeTitle">Asset tree</h2><p data-i18n="assetTreeSub">Select complete branches or individual categories to send to Google Earth.</p></div></div>
+        <div class="toolbar-row tree-toolbar"><button id="apsLoadBtn" class="button secondary" type="button" disabled data-i18n="loadTree">Load asset tree</button><label class="switch-inline"><input id="onlyGeoCategories" type="checkbox"><span data-i18n="onlyGeo">Show only categories with Latitude / Longitude</span></label></div>
+        <div id="assetTree" class="tree empty-state" data-i18n="connectTreeEmpty">Connect to APS and load the project to see its asset categories.</div>
+      </section>
+
+      <section class="card span-2">
+        <div class="step-heading"><span class="step">4</span><div><h2 data-i18n="apsLinks">KML links</h2><p data-i18n="apsLinksSub">Asset and project IDs come from APS. Disable links if you want a portable KML with no Forma URLs.</p></div></div>
+        <label class="switch-row"><input id="noFormaUrlAps" type="checkbox"><span><strong data-i18n="noFormaUrl">Do not create Autodesk Forma URLs</strong><small data-i18n="noFormaUrlApsHelp">The KML will contain attributes and coordinates only.</small></span></label>
+      </section>
+    </div>
+
+    <section class="card span-2">
+      <div class="step-heading"><span class="step">5</span><div><h2 data-i18n="kmlContentTitle">KML content</h2><p data-i18n="kmlContentSubtitle">Selected fields are stored as ExtendedData.</p></div></div>
+      <div class="toolbar-row"><button class="button secondary" id="selectAllBtn" type="button" data-i18n="selectAll">Select all</button><button class="button ghost" id="selectRecommendedBtn" type="button" data-i18n="recommended">Recommended</button><button class="button ghost" id="clearFieldsBtn" type="button" data-i18n="clear">Clear</button></div>
+      <div id="attributeList" class="attribute-grid empty-state" data-i18n="noAttributes">Load data to see available fields.</div>
+    </section>
+
+    <section class="card span-2">
+      <div class="step-heading"><span class="step">6</span><div><h2 data-i18n="previewTitle">Preview & selection</h2><p data-i18n="previewSubtitle">Review the full list and choose which assets will be included in the KML.</p></div></div>
+      <div id="validation" class="validation hidden"></div>
+      <div class="preview-toolbar">
+        <label class="preview-search"><span data-i18n="filterByName">Filter by name</span><input id="previewFilter" type="search" data-i18n-placeholder="filterPlaceholder" placeholder="Type to filter assets…" autocomplete="off"></label>
+        <span id="previewSelectionSummary" class="muted"></span>
+      </div>
+      <div class="table-wrap preview-table-wrap"><table><thead><tr><th class="select-col"><input id="previewSelectAll" type="checkbox" aria-label="Select all visible assets"></th><th data-i18n="name">Name</th><th>Latitude</th><th>Longitude</th><th>Asset ID</th><th data-i18n="status">Status</th></tr></thead><tbody id="previewBody"><tr><td colspan="6" class="muted" data-i18n="noData">No data.</td></tr></tbody></table></div>
+    </section>
+
+    <section class="card span-2 action-card"><div><h2 data-i18n="generateTitle">Generate KML</h2><p data-i18n="generateSubtitle">Designed for Google Earth Web and Google Earth Pro.</p></div><button id="downloadBtn" class="button primary" type="button" disabled data-i18n="downloadKml">Download KML</button></section>
+  </main>
+
+  <footer class="wrap footer"><p data-i18n="footer">Manual XLSX → KML is production-ready for testing. APS mode is read-only and designed for GitHub Pages with PKCE.</p></footer>
+
+  <div id="guideModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="guideTitle"><div class="modal-backdrop" data-close-guide></div><article class="modal-panel"><div class="modal-header"><div><div class="eyebrow dark" data-i18n="guideEyebrow">Before you start</div><h2 id="guideTitle" data-i18n="guideTitle">Assets → KML guide</h2></div><button id="closeGuideBtn" class="icon-button" type="button" aria-label="Close">×</button></div><div class="guide-content">
+    <section id="guideCoordinates"><h3 data-i18n="guideCoordsTitle">1. Latitude and Longitude are required</h3><div class="callout important"><strong data-i18n="required">Required</strong><p data-i18n="guideCoordsRequired">Forma Build Assets has no native Latitude or Longitude fields. Create both as custom attributes in every category you want to geolocate.</p></div><div class="code-pair"><code>Latitude</code><code>Longitude</code></div><p data-i18n="guideCoordsType">Use decimal degrees: Latitude -90…90 and Longitude -180…180.</p></section>
+    <section><h3 data-i18n="guideModesTitle">2. Choose Manual or APS</h3><p data-i18n="guideModesText">Manual reads the XLSX table export. APS signs the user in and reads project Assets directly, then lets you select branches of the asset tree.</p></section>
+    <section id="guideProject"><h3 data-i18n="guideProjectTitle">3. Project ID (Manual URLs)</h3><p data-i18n="guideProjectText">The XLSX contains the Asset ID (B3F ID), but not Project ID. When direct Forma links are enabled, copy the UUID immediately after /projects/ in the Build URL.</p><div class="url-example">https://acc.autodesk.com/build/assets/projects/<mark>6fc0c0f8-6005-478d-b5ef-283d76d81d68</mark>/assets?assetId=…</div><div class="callout tip"><strong data-i18n="tip">Tip</strong><p data-i18n="guideNoUrlTip">Enable “Do not create Autodesk Forma URLs” if you do not want links; then Project ID is unnecessary.</p></div></section>
+    <section><h3 data-i18n="guideApsTitle">4. APS mode</h3><p data-i18n="guideApsText">Use an APS Single-Page App with 3-legged OAuth + PKCE and the exact GitHub Pages URL as callback. No client secret belongs in this repository. After sign-in, load Assets, optionally filter to categories that expose Latitude and Longitude, select branches and generate KML.</p></section>
+    <section><h3 data-i18n="guideNativeTitle">Native vs custom fields</h3><p data-i18n="guideNativeText">From the clean Assets export supplied for this prototype, the native fields are: B3F ID, Name, Category, Description, Location, Status, Barcode and System Names. Latitude and Longitude are custom.</p></section>
+  </div></article></div>
+
+  <div id="aboutModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="aboutTitle"><div class="modal-backdrop" data-close-about></div><article class="modal-panel about-panel"><div class="modal-header"><div><div class="eyebrow dark" data-i18n="aboutEyebrow">About this project</div><h2 id="aboutTitle" data-i18n="aboutTitle">Forma Assets → KML</h2></div><button id="closeAboutBtn" class="icon-button" type="button" aria-label="Close">×</button></div><div class="guide-content about-content"><p data-i18n="aboutText">This app was developed by Diego González Pascual with help from ChatGPT.</p><p><a class="author-link" href="https://www.linkedin.com/in/diegogonzalezpascual/" target="_blank" rel="noopener noreferrer">Diego González Pascual · LinkedIn ↗</a></p><p class="muted" data-i18n="aboutPrivacy">The manual XLSX workflow runs entirely in your browser. The app is designed to be hosted as a static site on GitHub Pages.</p></div></article></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="kml.js"></script>
+  <script src="aps.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
