@@ -1,0 +1,1464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Asset detail - export Rail</name>
+  <Placemark>
+    <name>SIG-CORK-COBH-0001</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Junction Signal at 7 + 423 near Glounthaune on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b170d555-7c41-49a9-b26f-655c4b6d4ce5">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b170d555-7c41-49a9-b26f-655c4b6d4ce5</value></Data>
+      <Data name="B3F ID"><value>b170d555-7c41-49a9-b26f-655c4b6d4ce5</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0001</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Junction Signal at 7 + 423 near Glounthaune on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0001</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0001</value></Data>
+      <Data name="Latitude"><value>51.9017362652709</value></Data>
+      <Data name="Longitude"><value>-8.456835631</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0001</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>166</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.456835631,51.9017362652709,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0002</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 7 + 653 near Glounthaune on Cork (Kent) to Cobh; Down Main; Towards Cobh.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=43055fd6-09bf-4acc-b6b5-11e10eb4f092">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=43055fd6-09bf-4acc-b6b5-11e10eb4f092</value></Data>
+      <Data name="B3F ID"><value>43055fd6-09bf-4acc-b6b5-11e10eb4f092</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0002</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 7 + 653 near Glounthaune on Cork (Kent) to Cobh; Down Main; Towards Cobh.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0002</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0002</value></Data>
+      <Data name="Latitude"><value>51.9023304567328</value></Data>
+      <Data name="Longitude"><value>-8.454117001</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0002</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>333</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.454117001,51.9023304567328,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0003</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Approach Signal at 7 + 884 near Glounthaune on Cork (Kent) to Cobh; Single Line; Bi-directional.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=e6a8ad62-0d88-4bc1-a96c-9b83a59bea95">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=e6a8ad62-0d88-4bc1-a96c-9b83a59bea95</value></Data>
+      <Data name="B3F ID"><value>e6a8ad62-0d88-4bc1-a96c-9b83a59bea95</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0003</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Approach Signal at 7 + 884 near Glounthaune on Cork (Kent) to Cobh; Single Line; Bi-directional.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0003</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0003</value></Data>
+      <Data name="Latitude"><value>51.902446108</value></Data>
+      <Data name="Longitude"><value>-8.451743859</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0003</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>500</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.451743859,51.902446108,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0004</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 8 + 115 near Glounthaune on Cork (Kent) to Cobh; Loop; Local / yard movement.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=8d85a027-1b54-4d72-9476-c5dedaa805f4">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=8d85a027-1b54-4d72-9476-c5dedaa805f4</value></Data>
+      <Data name="B3F ID"><value>8d85a027-1b54-4d72-9476-c5dedaa805f4</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0004</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 8 + 115 near Glounthaune on Cork (Kent) to Cobh; Loop; Local / yard movement.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0004</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0004</value></Data>
+      <Data name="Latitude"><value>51.9033238041837</value></Data>
+      <Data name="Longitude"><value>-8.448611119</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0004</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>666</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.448611119,51.9033238041837,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0005</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 8 + 346 near Glounthaune on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=11b36980-2f46-4427-9571-a775b8e53420">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=11b36980-2f46-4427-9571-a775b8e53420</value></Data>
+      <Data name="B3F ID"><value>11b36980-2f46-4427-9571-a775b8e53420</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0005</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 8 + 346 near Glounthaune on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0005</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0005</value></Data>
+      <Data name="Latitude"><value>51.9032319131481</value></Data>
+      <Data name="Longitude"><value>-8.446538386</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0005</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>833</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.446538386,51.9032319131481,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0006</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Shunt / Subsidiary Signal at 8 + 576 near Glounthaune on Cork (Kent) to Cobh; Down Main; Towards Cobh.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=9e1d95a6-5626-450a-8e31-a2ae8622a45a">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=9e1d95a6-5626-450a-8e31-a2ae8622a45a</value></Data>
+      <Data name="B3F ID"><value>9e1d95a6-5626-450a-8e31-a2ae8622a45a</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0006</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Shunt / Subsidiary Signal at 8 + 576 near Glounthaune on Cork (Kent) to Cobh; Down Main; Towards Cobh.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0006</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0006</value></Data>
+      <Data name="Latitude"><value>51.903130539</value></Data>
+      <Data name="Longitude"><value>-8.444665856</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0006</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>1000</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.444665856,51.903130539,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0007</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Repeater / Banner Indicator at 8 + 807 near Glounthaune on Cork (Kent) to Cobh; Single Line; Bi-directional.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=1b51bc36-6348-4eb9-b5ae-2b97babd5fed">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=1b51bc36-6348-4eb9-b5ae-2b97babd5fed</value></Data>
+      <Data name="B3F ID"><value>1b51bc36-6348-4eb9-b5ae-2b97babd5fed</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0007</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Repeater / Banner Indicator at 8 + 807 near Glounthaune on Cork (Kent) to Cobh; Single Line; Bi-directional.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0007</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0007</value></Data>
+      <Data name="Latitude"><value>51.9029762397179</value></Data>
+      <Data name="Longitude"><value>-8.440710699</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0007</value></Data>
+      <Data name="Signal Function"><value>Controls diverging or converging movement</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>1166</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.440710699,51.9029762397179,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0008</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Junction Signal at 9 + 038 near Glounthaune on Cork (Kent) to Cobh; Loop; Local / yard movement.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=1d269a0e-79b7-416f-8dbf-e38fec400fd8">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=1d269a0e-79b7-416f-8dbf-e38fec400fd8</value></Data>
+      <Data name="B3F ID"><value>1d269a0e-79b7-416f-8dbf-e38fec400fd8</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0008</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Junction Signal at 9 + 038 near Glounthaune on Cork (Kent) to Cobh; Loop; Local / yard movement.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0008</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0008</value></Data>
+      <Data name="Latitude"><value>51.902560640024</value></Data>
+      <Data name="Longitude"><value>-8.435170482</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0008</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>1333</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.435170482,51.902560640024,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0009</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Starter Signal at 9 + 269 near Glounthaune on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=57bd7b71-37f6-4fa4-a1a7-2f012085676e">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=57bd7b71-37f6-4fa4-a1a7-2f012085676e</value></Data>
+      <Data name="B3F ID"><value>57bd7b71-37f6-4fa4-a1a7-2f012085676e</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0009</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Starter Signal at 9 + 269 near Glounthaune on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0009</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0009</value></Data>
+      <Data name="Latitude"><value>51.9026831042962</value></Data>
+      <Data name="Longitude"><value>-8.437532066</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0009</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>1500</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.437532066,51.9026831042962,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0010</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 10 + 055 near Fota on Cork (Kent) to Cobh; Down Main; Towards Cobh.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=0815b2b4-d576-40a6-911f-009a70597721">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=0815b2b4-d576-40a6-911f-009a70597721</value></Data>
+      <Data name="B3F ID"><value>0815b2b4-d576-40a6-911f-009a70597721</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0010</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 10 + 055 near Fota on Cork (Kent) to Cobh; Down Main; Towards Cobh.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0010</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0010</value></Data>
+      <Data name="Latitude"><value>51.9026419550189</value></Data>
+      <Data name="Longitude"><value>-8.432760457</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0010</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>1666</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.432760457,51.9026419550189,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0011</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 10 + 611 near Fota on Cork (Kent) to Cobh; Single Line; Bi-directional.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=eb1802db-f63e-462a-b3e6-ab48b579dc06">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=eb1802db-f63e-462a-b3e6-ab48b579dc06</value></Data>
+      <Data name="B3F ID"><value>eb1802db-f63e-462a-b3e6-ab48b579dc06</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0011</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 10 + 611 near Fota on Cork (Kent) to Cobh; Single Line; Bi-directional.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cork Kent</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0011</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0011</value></Data>
+      <Data name="Latitude"><value>51.9028312303795</value></Data>
+      <Data name="Longitude"><value>-8.428925969</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0011</value></Data>
+      <Data name="Signal Function"><value>Controls low-speed shunt or yard movement</value></Data>
+      <Data name="Station / Area"><value>Cork Kent</value></Data>
+      <Data name="Chainage"><value>1833</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.428925969,51.9028312303795,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0012</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Starter Signal at 11 + 166 near Fota on Cork (Kent) to Cobh; Loop; Local / yard movement.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=1262fcb1-7e79-4708-8f7d-91b674405278">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=1262fcb1-7e79-4708-8f7d-91b674405278</value></Data>
+      <Data name="B3F ID"><value>1262fcb1-7e79-4708-8f7d-91b674405278</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0012</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Starter Signal at 11 + 166 near Fota on Cork (Kent) to Cobh; Loop; Local / yard movement.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0012</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0012</value></Data>
+      <Data name="Latitude"><value>51.9029976483531</value></Data>
+      <Data name="Longitude"><value>-8.425583482</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0012</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>2000</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.425583482,51.9029976483531,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0013</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Approach Signal at 11 + 722 near Fota on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c3a57de5-2729-4849-8549-2116c23a6590">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c3a57de5-2729-4849-8549-2116c23a6590</value></Data>
+      <Data name="B3F ID"><value>c3a57de5-2729-4849-8549-2116c23a6590</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0013</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Approach Signal at 11 + 722 near Fota on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0013</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0013</value></Data>
+      <Data name="Latitude"><value>51.9034081190579</value></Data>
+      <Data name="Longitude"><value>-8.421972404</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0013</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>2166</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.421972404,51.9034081190579,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0014</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 12 + 277 near Fota on Cork (Kent) to Cobh; Down Main; Towards Cobh.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c99a8868-b65b-4928-9763-9a3687ab555a">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c99a8868-b65b-4928-9763-9a3687ab555a</value></Data>
+      <Data name="B3F ID"><value>c99a8868-b65b-4928-9763-9a3687ab555a</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0014</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 12 + 277 near Fota on Cork (Kent) to Cobh; Down Main; Towards Cobh.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0014</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0014</value></Data>
+      <Data name="Latitude"><value>51.9039469742648</value></Data>
+      <Data name="Longitude"><value>-8.417583246</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0014</value></Data>
+      <Data name="Signal Function"><value>Controls diverging or converging movement</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>2333</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.417583246,51.9039469742648,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0015</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Junction Signal at 12 + 833 near Carrigaloe on Cork (Kent) to Cobh; Single Line; Bi-directional.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b499c1a2-41bb-460a-95cb-7a5ce75a6850">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b499c1a2-41bb-460a-95cb-7a5ce75a6850</value></Data>
+      <Data name="B3F ID"><value>b499c1a2-41bb-460a-95cb-7a5ce75a6850</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0015</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Junction Signal at 12 + 833 near Carrigaloe on Cork (Kent) to Cobh; Single Line; Bi-directional.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0015</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0015</value></Data>
+      <Data name="Latitude"><value>51.9043528411801</value></Data>
+      <Data name="Longitude"><value>-8.414312814</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0015</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>2863</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.414312814,51.9043528411801,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0016</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 13 + 388 near Carrigaloe on Cork (Kent) to Cobh; Loop; Local / yard movement.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=6004d362-d674-4f6a-a067-af336c1cb41f">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=6004d362-d674-4f6a-a067-af336c1cb41f</value></Data>
+      <Data name="B3F ID"><value>6004d362-d674-4f6a-a067-af336c1cb41f</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0016</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 13 + 388 near Carrigaloe on Cork (Kent) to Cobh; Loop; Local / yard movement.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0016</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0016</value></Data>
+      <Data name="Latitude"><value>51.9053548800756</value></Data>
+      <Data name="Longitude"><value>-8.406111179</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0016</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>3227</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.406111179,51.9053548800756,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0017</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Shunt / Subsidiary Signal at 13 + 944 near Carrigaloe on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=15258e27-53db-43ed-9371-9a2725f22030">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=15258e27-53db-43ed-9371-9a2725f22030</value></Data>
+      <Data name="B3F ID"><value>15258e27-53db-43ed-9371-9a2725f22030</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0017</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Shunt / Subsidiary Signal at 13 + 944 near Carrigaloe on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0017</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0017</value></Data>
+      <Data name="Latitude"><value>51.905938867949</value></Data>
+      <Data name="Longitude"><value>-8.398868775</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0017</value></Data>
+      <Data name="Signal Function"><value>Repeats aspect visibility where sighting is restricted</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>3590</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.398868775,51.905938867949,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0018</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Approach Signal at 14 + 916 near Carrigaloe on Cork (Kent) to Cobh; Down Main; Towards Cobh.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d2a6b8fc-05d9-475d-a486-62373db965d3">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d2a6b8fc-05d9-475d-a486-62373db965d3</value></Data>
+      <Data name="B3F ID"><value>d2a6b8fc-05d9-475d-a486-62373db965d3</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0018</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Approach Signal at 14 + 916 near Carrigaloe on Cork (Kent) to Cobh; Down Main; Towards Cobh.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0018</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0018</value></Data>
+      <Data name="Latitude"><value>51.9058647506268</value></Data>
+      <Data name="Longitude"><value>-8.39120412</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0018</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>3954</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.39120412,51.9058647506268,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0019</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 15 + 333 near Rushbrooke on Cork (Kent) to Cobh; Single Line; Bi-directional.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c7f9bcb0-5798-401a-bc8c-101fad2d0d11">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c7f9bcb0-5798-401a-bc8c-101fad2d0d11</value></Data>
+      <Data name="B3F ID"><value>c7f9bcb0-5798-401a-bc8c-101fad2d0d11</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0019</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 15 + 333 near Rushbrooke on Cork (Kent) to Cobh; Single Line; Bi-directional.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0019</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0019</value></Data>
+      <Data name="Latitude"><value>51.9056838978176</value></Data>
+      <Data name="Longitude"><value>-8.385754499</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0019</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>4318</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.385754499,51.9056838978176,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0020</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 15 + 750 near Rushbrooke on Cork (Kent) to Cobh; Loop; Local / yard movement.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=26da9250-b670-425a-b832-8175aa4d4f1c">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=26da9250-b670-425a-b832-8175aa4d4f1c</value></Data>
+      <Data name="B3F ID"><value>26da9250-b670-425a-b832-8175aa4d4f1c</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0020</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 15 + 750 near Rushbrooke on Cork (Kent) to Cobh; Loop; Local / yard movement.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0020</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0020</value></Data>
+      <Data name="Latitude"><value>51.9065168525643</value></Data>
+      <Data name="Longitude"><value>-8.378584009</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0020</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>4681</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.378584009,51.9065168525643,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0021</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Starter Signal at 16 + 166 near Rushbrooke on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=023259a9-be27-433d-9111-d957bf08254e">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=023259a9-be27-433d-9111-d957bf08254e</value></Data>
+      <Data name="B3F ID"><value>023259a9-be27-433d-9111-d957bf08254e</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0021</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Starter Signal at 16 + 166 near Rushbrooke on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0021</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0021</value></Data>
+      <Data name="Latitude"><value>51.9068448987628</value></Data>
+      <Data name="Longitude"><value>-8.371404512</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0021</value></Data>
+      <Data name="Signal Function"><value>Controls diverging or converging movement</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>5045</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.371404512,51.9068448987628,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0022</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Junction Signal at 16 + 583 near Rushbrooke on Cork (Kent) to Cobh; Down Main; Towards Cobh.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b2ffb915-b22f-4069-9604-ec8b3be19859">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b2ffb915-b22f-4069-9604-ec8b3be19859</value></Data>
+      <Data name="B3F ID"><value>b2ffb915-b22f-4069-9604-ec8b3be19859</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0022</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Junction Signal at 16 + 583 near Rushbrooke on Cork (Kent) to Cobh; Down Main; Towards Cobh.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0022</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0022</value></Data>
+      <Data name="Latitude"><value>51.9070383547771</value></Data>
+      <Data name="Longitude"><value>-8.364750955</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0022</value></Data>
+      <Data name="Signal Function"><value>Controls low-speed shunt or yard movement</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>5409</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.364750955,51.9070383547771,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0023</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Approach Signal at 17 + 185 near Rushbrooke on Cork (Kent) to Cobh; Single Line; Bi-directional.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d05a520a-7879-467d-889f-e51ff99dcc4b">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d05a520a-7879-467d-889f-e51ff99dcc4b</value></Data>
+      <Data name="B3F ID"><value>d05a520a-7879-467d-889f-e51ff99dcc4b</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0023</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Approach Signal at 17 + 185 near Rushbrooke on Cork (Kent) to Cobh; Single Line; Bi-directional.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Little Island</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0023</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0023</value></Data>
+      <Data name="Latitude"><value>51.9073719805359</value></Data>
+      <Data name="Longitude"><value>-8.357473291</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0023</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Little Island</value></Data>
+      <Data name="Chainage"><value>5772</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.357473291,51.9073719805359,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0024</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Repeater / Banner Indicator at 17 + 371 near Rushbrooke on Cork (Kent) to Cobh; Loop; Local / yard movement.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=7c11cbfe-cdb2-4deb-b455-c151afc70287">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=7c11cbfe-cdb2-4deb-b455-c151afc70287</value></Data>
+      <Data name="B3F ID"><value>7c11cbfe-cdb2-4deb-b455-c151afc70287</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0024</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Repeater / Banner Indicator at 17 + 371 near Rushbrooke on Cork (Kent) to Cobh; Loop; Local / yard movement.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0024</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0024</value></Data>
+      <Data name="Latitude"><value>51.9081253658903</value></Data>
+      <Data name="Longitude"><value>-8.352899313</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0024</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>6136</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.352899313,51.9081253658903,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0025</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 17 + 557 near Cobh on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=20d0d6a2-809a-4cdc-a610-a1347969834f">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=20d0d6a2-809a-4cdc-a610-a1347969834f</value></Data>
+      <Data name="B3F ID"><value>20d0d6a2-809a-4cdc-a610-a1347969834f</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0025</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 17 + 557 near Cobh on Cork (Kent) to Cobh; Up Main; Towards Cork Kent.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0025</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0025</value></Data>
+      <Data name="Latitude"><value>51.9095874476999</value></Data>
+      <Data name="Longitude"><value>-8.347694331</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0025</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>6730</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.347694331,51.9095874476999,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0026</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Main Running Signal at 17 + 742 near Cobh on Cork (Kent) to Cobh; Down Main; Towards Cobh.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=743b6986-778c-4355-ba2e-2a25ae55d021">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=743b6986-778c-4355-ba2e-2a25ae55d021</value></Data>
+      <Data name="B3F ID"><value>743b6986-778c-4355-ba2e-2a25ae55d021</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0026</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Main Running Signal at 17 + 742 near Cobh on Cork (Kent) to Cobh; Down Main; Towards Cobh.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0026</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0026</value></Data>
+      <Data name="Latitude"><value>51.9105309978781</value></Data>
+      <Data name="Longitude"><value>-8.342710252</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0026</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>6961</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.342710252,51.9105309978781,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0027</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Station Starter Signal at 17 + 928 near Cobh on Cork (Kent) to Cobh; Single Line; Bi-directional.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b92d2830-7359-4ecc-99f5-0c78c33024ba">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b92d2830-7359-4ecc-99f5-0c78c33024ba</value></Data>
+      <Data name="B3F ID"><value>b92d2830-7359-4ecc-99f5-0c78c33024ba</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0027</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Station Starter Signal at 17 + 928 near Cobh on Cork (Kent) to Cobh; Single Line; Bi-directional.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0027</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0027</value></Data>
+      <Data name="Latitude"><value>51.9109679684802</value></Data>
+      <Data name="Longitude"><value>-8.338708467</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0027</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>7192</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.338708467,51.9109679684802,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0028</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p>Shunt / Subsidiary Signal at 18 + 114 near Cobh on Cork (Kent) to Cobh; Loop; Local / yard movement.</p><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=4311eb99-4606-4e3c-a0d6-cd9f58d767c2">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=4311eb99-4606-4e3c-a0d6-cd9f58d767c2</value></Data>
+      <Data name="B3F ID"><value>4311eb99-4606-4e3c-a0d6-cd9f58d767c2</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0028</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Description"><value>Shunt / Subsidiary Signal at 18 + 114 near Cobh on Cork (Kent) to Cobh; Loop; Local / yard movement.</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0028</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0028</value></Data>
+      <Data name="Latitude"><value>51.9112408380288</value></Data>
+      <Data name="Longitude"><value>-8.336008288</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0028</value></Data>
+      <Data name="Signal Function"><value>Controls diverging or converging movement</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>7423</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.336008288,51.9112408380288,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0029</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d26e17e8-2bf6-47e0-8acc-55984b00e61f">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d26e17e8-2bf6-47e0-8acc-55984b00e61f</value></Data>
+      <Data name="B3F ID"><value>d26e17e8-2bf6-47e0-8acc-55984b00e61f</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0029</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0029</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0029</value></Data>
+      <Data name="Latitude"><value>51.9113968400692</value></Data>
+      <Data name="Longitude"><value>-8.333435407</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0029</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>7653</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.333435407,51.9113968400692,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0030</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=391a4146-dbad-4293-a123-3d4fe2a16c15">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=391a4146-dbad-4293-a123-3d4fe2a16c15</value></Data>
+      <Data name="B3F ID"><value>391a4146-dbad-4293-a123-3d4fe2a16c15</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0030</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0030</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0030</value></Data>
+      <Data name="Latitude"><value>51.9115373109202</value></Data>
+      <Data name="Longitude"><value>-8.32977401</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0030</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>7884</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.32977401,51.9115373109202,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0031</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=e09942ea-a21e-40d2-a5e6-331ed9619742">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=e09942ea-a21e-40d2-a5e6-331ed9619742</value></Data>
+      <Data name="B3F ID"><value>e09942ea-a21e-40d2-a5e6-331ed9619742</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0031</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0031</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0031</value></Data>
+      <Data name="Latitude"><value>51.9113790278124</value></Data>
+      <Data name="Longitude"><value>-8.32646025</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0031</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>8115</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.32646025,51.9113790278124,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0032</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=fcc22035-7d6a-45e9-9e39-b507cb12cdfa">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=fcc22035-7d6a-45e9-9e39-b507cb12cdfa</value></Data>
+      <Data name="B3F ID"><value>fcc22035-7d6a-45e9-9e39-b507cb12cdfa</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0032</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0032</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0032</value></Data>
+      <Data name="Latitude"><value>51.9113186197518</value></Data>
+      <Data name="Longitude"><value>-8.324959183</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0032</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>8346</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.324959183,51.9113186197518,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0033</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=e906e873-457a-4c2d-94e4-9f8ac4825bb9">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=e906e873-457a-4c2d-94e4-9f8ac4825bb9</value></Data>
+      <Data name="B3F ID"><value>e906e873-457a-4c2d-94e4-9f8ac4825bb9</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0033</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0033</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0033</value></Data>
+      <Data name="Latitude"><value>51.9108164691704</value></Data>
+      <Data name="Longitude"><value>-8.32184902</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0033</value></Data>
+      <Data name="Signal Function"><value>Controls low-speed shunt or yard movement</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>8576</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.32184902,51.9108164691704,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0034</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c4041077-494c-439d-a865-37e09949654b">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=c4041077-494c-439d-a865-37e09949654b</value></Data>
+      <Data name="B3F ID"><value>c4041077-494c-439d-a865-37e09949654b</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0034</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0034</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0034</value></Data>
+      <Data name="Latitude"><value>51.9101780019615</value></Data>
+      <Data name="Longitude"><value>-8.319347167</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0034</value></Data>
+      <Data name="Signal Function"><value>Repeats aspect visibility where sighting is restricted</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>8807</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.319347167,51.9101780019615,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0035</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=269d2fd0-f213-47d2-bc09-ee09fc3e86d9">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=269d2fd0-f213-47d2-bc09-ee09fc3e86d9</value></Data>
+      <Data name="B3F ID"><value>269d2fd0-f213-47d2-bc09-ee09fc3e86d9</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0035</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0035</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0035</value></Data>
+      <Data name="Latitude"><value>51.9086506236056</value></Data>
+      <Data name="Longitude"><value>-8.316708122</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0035</value></Data>
+      <Data name="Signal Function"><value>Controls diverging or converging movement</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>9038</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.316708122,51.9086506236056,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0036</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=60152eae-b12f-401f-9994-ce1139f22000">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=60152eae-b12f-401f-9994-ce1139f22000</value></Data>
+      <Data name="B3F ID"><value>60152eae-b12f-401f-9994-ce1139f22000</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0036</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Glounthaune</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0036</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0036</value></Data>
+      <Data name="Latitude"><value>51.9066925462852</value></Data>
+      <Data name="Longitude"><value>-8.315134398</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0036</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Glounthaune</value></Data>
+      <Data name="Chainage"><value>9269</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.315134398,51.9066925462852,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0037</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=a15a2b04-265c-4c7c-a7d7-f2e3e27ccd47">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=a15a2b04-265c-4c7c-a7d7-f2e3e27ccd47</value></Data>
+      <Data name="B3F ID"><value>a15a2b04-265c-4c7c-a7d7-f2e3e27ccd47</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0037</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Fota</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0037</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0037</value></Data>
+      <Data name="Latitude"><value>51.903538203446</value></Data>
+      <Data name="Longitude"><value>-8.315403924</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0037</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Fota</value></Data>
+      <Data name="Chainage"><value>10055</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.315403924,51.903538203446,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0038</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b9a7045d-2beb-4c84-a1d5-b9faf5b2a869">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b9a7045d-2beb-4c84-a1d5-b9faf5b2a869</value></Data>
+      <Data name="B3F ID"><value>b9a7045d-2beb-4c84-a1d5-b9faf5b2a869</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0038</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Fota</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0038</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0038</value></Data>
+      <Data name="Latitude"><value>51.9000076166348</value></Data>
+      <Data name="Longitude"><value>-8.316447628</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0038</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Fota</value></Data>
+      <Data name="Chainage"><value>10611</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.316447628,51.9000076166348,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0039</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=631d6fc9-0bf8-456f-a162-90d5d770ef9f">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=631d6fc9-0bf8-456f-a162-90d5d770ef9f</value></Data>
+      <Data name="B3F ID"><value>631d6fc9-0bf8-456f-a162-90d5d770ef9f</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0039</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Fota</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0039</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0039</value></Data>
+      <Data name="Latitude"><value>51.8960766107829</value></Data>
+      <Data name="Longitude"><value>-8.318458632</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0039</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Fota</value></Data>
+      <Data name="Chainage"><value>11166</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.318458632,51.8960766107829,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0040</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=654bf5bc-1d26-4d61-95b2-d557ced8b4de">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=654bf5bc-1d26-4d61-95b2-d557ced8b4de</value></Data>
+      <Data name="B3F ID"><value>654bf5bc-1d26-4d61-95b2-d557ced8b4de</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0040</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Fota</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0040</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0040</value></Data>
+      <Data name="Latitude"><value>51.8909518518228</value></Data>
+      <Data name="Longitude"><value>-8.319287336</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0040</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Fota</value></Data>
+      <Data name="Chainage"><value>11722</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.319287336,51.8909518518228,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0041</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=eba0fb44-2c55-4b33-a7a8-a4538e9c23d5">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=eba0fb44-2c55-4b33-a7a8-a4538e9c23d5</value></Data>
+      <Data name="B3F ID"><value>eba0fb44-2c55-4b33-a7a8-a4538e9c23d5</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0041</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Fota</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0041</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0041</value></Data>
+      <Data name="Latitude"><value>51.8861946605834</value></Data>
+      <Data name="Longitude"><value>-8.318859176</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0041</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Fota</value></Data>
+      <Data name="Chainage"><value>12277</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.318859176,51.8861946605834,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0042</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=20f50b26-6e0f-48d6-8417-6c9578b3541a">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=20f50b26-6e0f-48d6-8417-6c9578b3541a</value></Data>
+      <Data name="B3F ID"><value>20f50b26-6e0f-48d6-8417-6c9578b3541a</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0042</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Carrigaloe</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0042</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0042</value></Data>
+      <Data name="Latitude"><value>51.8799406450774</value></Data>
+      <Data name="Longitude"><value>-8.321311627</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0042</value></Data>
+      <Data name="Signal Function"><value>Controls diverging or converging movement</value></Data>
+      <Data name="Station / Area"><value>Carrigaloe</value></Data>
+      <Data name="Chainage"><value>12833</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.321311627,51.8799406450774,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0043</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=53349906-ec59-4731-81c1-f6998db3c542">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=53349906-ec59-4731-81c1-f6998db3c542</value></Data>
+      <Data name="B3F ID"><value>53349906-ec59-4731-81c1-f6998db3c542</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0043</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Carrigaloe</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0043</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0043</value></Data>
+      <Data name="Latitude"><value>51.874631958769</value></Data>
+      <Data name="Longitude"><value>-8.324347423</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0043</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Carrigaloe</value></Data>
+      <Data name="Chainage"><value>13388</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.324347423,51.874631958769,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0044</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d2869e66-d697-4647-80da-7663eafbfabe">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=d2869e66-d697-4647-80da-7663eafbfabe</value></Data>
+      <Data name="B3F ID"><value>d2869e66-d697-4647-80da-7663eafbfabe</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0044</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Carrigaloe</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0044</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0044</value></Data>
+      <Data name="Latitude"><value>51.8683179576201</value></Data>
+      <Data name="Longitude"><value>-8.324641956</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0044</value></Data>
+      <Data name="Signal Function"><value>Controls low-speed shunt or yard movement</value></Data>
+      <Data name="Station / Area"><value>Carrigaloe</value></Data>
+      <Data name="Chainage"><value>13944</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.324641956,51.8683179576201,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0045</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=2168e0b8-08b0-464b-8352-83206c545351">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=2168e0b8-08b0-464b-8352-83206c545351</value></Data>
+      <Data name="B3F ID"><value>2168e0b8-08b0-464b-8352-83206c545351</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0045</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Carrigaloe</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0045</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0045</value></Data>
+      <Data name="Latitude"><value>51.861352633206</value></Data>
+      <Data name="Longitude"><value>-8.325211382</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0045</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Carrigaloe</value></Data>
+      <Data name="Chainage"><value>14916</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.325211382,51.861352633206,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0046</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=6c4062c7-8568-4d9b-9391-8d839951685e">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=6c4062c7-8568-4d9b-9391-8d839951685e</value></Data>
+      <Data name="B3F ID"><value>6c4062c7-8568-4d9b-9391-8d839951685e</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0046</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Rushbrooke</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0046</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0046</value></Data>
+      <Data name="Latitude"><value>51.8532420441957</value></Data>
+      <Data name="Longitude"><value>-8.326442164</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0046</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Rushbrooke</value></Data>
+      <Data name="Chainage"><value>15333</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.326442164,51.8532420441957,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0047</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=200b0bc5-9012-4a87-9ecc-7e06a3972d26">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=200b0bc5-9012-4a87-9ecc-7e06a3972d26</value></Data>
+      <Data name="B3F ID"><value>200b0bc5-9012-4a87-9ecc-7e06a3972d26</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0047</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Rushbrooke</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0047</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0047</value></Data>
+      <Data name="Latitude"><value>51.8505128887943</value></Data>
+      <Data name="Longitude"><value>-8.324061549</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0047</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Rushbrooke</value></Data>
+      <Data name="Chainage"><value>15750</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.324061549,51.8505128887943,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0048</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=ae7bddbf-e524-4280-86ae-a4b8b2b44bfb">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=ae7bddbf-e524-4280-86ae-a4b8b2b44bfb</value></Data>
+      <Data name="B3F ID"><value>ae7bddbf-e524-4280-86ae-a4b8b2b44bfb</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0048</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Rushbrooke</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0048</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0048</value></Data>
+      <Data name="Latitude"><value>51.8486636495018</value></Data>
+      <Data name="Longitude"><value>-8.320714447</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0048</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Rushbrooke</value></Data>
+      <Data name="Chainage"><value>16166</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.320714447,51.8486636495018,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0049</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=de9a7eab-5f33-4732-9c5d-b706c6c35392">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=de9a7eab-5f33-4732-9c5d-b706c6c35392</value></Data>
+      <Data name="B3F ID"><value>de9a7eab-5f33-4732-9c5d-b706c6c35392</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0049</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Rushbrooke</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0049</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0049</value></Data>
+      <Data name="Latitude"><value>51.8465676894237</value></Data>
+      <Data name="Longitude"><value>-8.316664567</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0049</value></Data>
+      <Data name="Signal Function"><value>Controls diverging or converging movement</value></Data>
+      <Data name="Station / Area"><value>Rushbrooke</value></Data>
+      <Data name="Chainage"><value>16583</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.316664567,51.8465676894237,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0050</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b5038c90-25ef-4609-a3ec-55677375aff2">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=b5038c90-25ef-4609-a3ec-55677375aff2</value></Data>
+      <Data name="B3F ID"><value>b5038c90-25ef-4609-a3ec-55677375aff2</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0050</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Rushbrooke</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0050</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0050</value></Data>
+      <Data name="Latitude"><value>51.8463497902058</value></Data>
+      <Data name="Longitude"><value>-8.313159993</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0050</value></Data>
+      <Data name="Signal Function"><value>Controls approach to station limits</value></Data>
+      <Data name="Station / Area"><value>Rushbrooke</value></Data>
+      <Data name="Chainage"><value>17185</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.313159993,51.8463497902058,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0051</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=37c7e4a5-3d7e-441e-b2a5-cbf9f15d80f2">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=37c7e4a5-3d7e-441e-b2a5-cbf9f15d80f2</value></Data>
+      <Data name="B3F ID"><value>37c7e4a5-3d7e-441e-b2a5-cbf9f15d80f2</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0051</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Rushbrooke</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0051</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0051</value></Data>
+      <Data name="Latitude"><value>51.8470050559878</value></Data>
+      <Data name="Longitude"><value>-8.309866129</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0051</value></Data>
+      <Data name="Signal Function"><value>Repeats aspect visibility where sighting is restricted</value></Data>
+      <Data name="Station / Area"><value>Rushbrooke</value></Data>
+      <Data name="Chainage"><value>17371</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.309866129,51.8470050559878,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0052</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=cb356b98-6302-4881-b473-6b745685024e">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=cb356b98-6302-4881-b473-6b745685024e</value></Data>
+      <Data name="B3F ID"><value>cb356b98-6302-4881-b473-6b745685024e</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0052</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cobh</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0052</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0052</value></Data>
+      <Data name="Latitude"><value>51.8476986194229</value></Data>
+      <Data name="Longitude"><value>-8.305976573</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0052</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Cobh</value></Data>
+      <Data name="Chainage"><value>17557</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.305976573,51.8476986194229,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0053</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=730a6bc9-cee9-4538-b479-c7e163382ef7">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=730a6bc9-cee9-4538-b479-c7e163382ef7</value></Data>
+      <Data name="B3F ID"><value>730a6bc9-cee9-4538-b479-c7e163382ef7</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0053</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cobh</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0053</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0053</value></Data>
+      <Data name="Latitude"><value>51.8480818555971</value></Data>
+      <Data name="Longitude"><value>-8.304199616</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0053</value></Data>
+      <Data name="Signal Function"><value>Movement authority for main running movements</value></Data>
+      <Data name="Station / Area"><value>Cobh</value></Data>
+      <Data name="Chainage"><value>17742</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.304199616,51.8480818555971,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0054</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=6d434d0f-ac5e-43f9-a75e-2b5a36c64a17">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=6d434d0f-ac5e-43f9-a75e-2b5a36c64a17</value></Data>
+      <Data name="B3F ID"><value>6d434d0f-ac5e-43f9-a75e-2b5a36c64a17</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0054</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cobh</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0054</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0054</value></Data>
+      <Data name="Latitude"><value>51.8482956394243</value></Data>
+      <Data name="Longitude"><value>-8.302823365</value></Data>
+      <Data name="Operational Criticality"><value>High</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0054</value></Data>
+      <Data name="Signal Function"><value>Authority to depart platform or station area</value></Data>
+      <Data name="Station / Area"><value>Cobh</value></Data>
+      <Data name="Chainage"><value>17928</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.302823365,51.8482956394243,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>SIG-CORK-COBH-0055</name>
+    <description><![CDATA[<div style="font-family:Arial,sans-serif;line-height:1.45"><p><a href="https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=ee03a86c-9af6-42bb-b03c-e8113ae3c728">Open in Autodesk Forma Build</a></p></div>]]></description>
+    <ExtendedData>
+      <Data name="Forma Project ID"><value>6fc0c0f8-6005-478d-b5ef-283d76d81d68</value></Data>
+      <Data name="Forma Asset URL"><value>https://acc.autodesk.com/build/assets/projects/6fc0c0f8-6005-478d-b5ef-283d76d81d68/assets?assetId=ee03a86c-9af6-42bb-b03c-e8113ae3c728</value></Data>
+      <Data name="B3F ID"><value>ee03a86c-9af6-42bb-b03c-e8113ae3c728</value></Data>
+      <Data name="Name"><value>SIG-CORK-COBH-0055</value></Data>
+      <Data name="Category"><value>Rail &gt; Signalling</value></Data>
+      <Data name="Location"><value>Testing Rail Network &gt; ORK-COBH - Cork (Kent) to Cobh &gt; Cobh</value></Data>
+      <Data name="Status"><value>Operational</value></Data>
+      <Data name="Asset ID"><value>SIG-CORK-COBH-0055</value></Data>
+      <Data name="Functional Location"><value>IE-IR-RT-CORK-COBH-SIG-0055</value></Data>
+      <Data name="Latitude"><value>51.848631022</value></Data>
+      <Data name="Longitude"><value>-8.300957059</value></Data>
+      <Data name="Operational Criticality"><value>Medium</value></Data>
+      <Data name="Route / Line Name"><value>Cork (Kent) to Cobh</value></Data>
+      <Data name="Route Section ID"><value>CORK-COBH</value></Data>
+      <Data name="Safety Criticality"><value>Safety Critical</value></Data>
+      <Data name="Signal Asset Number"><value>CORK-COBH-SIG-0055</value></Data>
+      <Data name="Signal Function"><value>Controls low-speed shunt or yard movement</value></Data>
+      <Data name="Station / Area"><value>Cobh</value></Data>
+      <Data name="Chainage"><value>18114</value></Data>
+    </ExtendedData>
+    <Point><coordinates>-8.300957059,51.848631022,0</coordinates></Point>
+  </Placemark>
+</Document>
+</kml>
