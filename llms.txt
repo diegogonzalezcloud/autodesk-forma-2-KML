@@ -1,0 +1,29 @@
+# Autodesk Forma Build Assets to KML (Asset2KML)
+
+> Free, browser-based tool that converts an Autodesk Forma Build Assets table export (.xlsx) into a KML file for Google Earth Web or Google Earth Pro, with selected asset attributes and optional direct links back to each asset in Forma Build. Static site, no backend, no APS connection. MIT licence.
+
+- App: https://diegogonzalezcloud.github.io/autodesk-forma-2-KML/
+- Source: https://github.com/diegogonzalezcloud/autodesk-forma-2-KML
+- Author: Diego González Pascual. Not an official Autodesk product.
+
+## Workflow
+
+Autodesk Forma Build Assets → XLSX export → Asset2KML → KML → Google Earth (File → Import file).
+
+1. In Forma Build, add two numeric custom attributes to the assets: Latitude and Longitude (decimal degrees). They are not native Forma fields.
+2. Export the Assets table to .xlsx.
+3. Load it in the app. It detects B3F ID (the Forma asset ID), Name, Description, Latitude and Longitude.
+4. Optionally enter the Forma Project ID to add a link per asset: https://acc.autodesk.com/build/assets/projects/{projectId}/assets?assetId={assetId}
+5. Choose the attributes to include as KML ExtendedData, filter and select assets, and download the KML.
+
+## Examples
+
+- docs/examples/Asset detail - export Rail.xlsx: sample Forma Build Assets export.
+- docs/examples/Forma_Build_Assets.kml: KML generated from it.
+
+## Related
+
+- IFC + Forma Build Assets to Esri SLPK: https://diegogonzalezcloud.github.io/ifc-2-SLPK/
+- FBX to GLB/KML for Google Earth: https://diegogonzalezcloud.github.io/FBX-Geo-Converter/
+
+Interface in English and Spanish.
